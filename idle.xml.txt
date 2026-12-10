@@ -1,0 +1,5 @@
+<CiscoIPPhoneImage>
+  <LocationX>-1</LocationX>
+  <LocationY>-1</LocationY>
+  <URL>http://<137.232.0.145>/wallpaper.png</URL>
+</CiscoIPPhoneImage>
